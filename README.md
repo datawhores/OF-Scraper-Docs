@@ -1,29 +1,8 @@
 # Welcome
 
-OF-Scraper is a command-line tool that lets you download media from OnlyFans and perform bulk actions like liking or unliking posts
-
-***
-
-## Installation&#x20;
-
-{% content-ref url="requirements.md" %}
-[requirements.md](requirements.md)
-{% endcontent-ref %}
-
-{% content-ref url="installation/" %}
-[installation](installation/)
-{% endcontent-ref %}
+OF-Scraper is a command-line tool for downloading media and running bulk actions (like liking or unliking posts) across OnlyFans and Fansly\
+\
+[Updated Docs](https://cloakedkeys.gitbook.io/ofsc)
 
 
 
-***
-
-## After Install
-
-{% content-ref url="getting-started/" %}
-[getting-started](getting-started/)
-{% endcontent-ref %}
-
-{% content-ref url="faq/" %}
-[faq](faq/)
-{% endcontent-ref %}
